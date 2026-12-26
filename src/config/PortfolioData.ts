@@ -520,8 +520,8 @@ export const clientProducts: ShippedProduct[] = [
     role: 'Founding Software Engineer at ONEUPAI',
     liveUrl: 'https://wonkerbots.ai',
     domain: 'wonkerbots.ai',
-    image: '/project/wonkerbots.png',
-    imagePosition: 'top',
+    image: '/project/wonkerbots-showcase.jpg',
+    imagePosition: 'center',
     metrics: ['$2K+ MRR', '100+ Users'],
     stack: [
       'Next.js',

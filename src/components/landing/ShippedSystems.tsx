@@ -173,12 +173,10 @@ export default function ShippedSystems() {
           </div>
         </BlurReveal>
 
-        {/* Part A — Uniform 2-Column Architectural Matte Gallery */}
+        {/* Part A — Uniform 2-Column Architectural Matte Gallery (16:9 Exact Match) */}
         <StaggerGrid className="mt-10 grid grid-cols-1 gap-8 md:grid-cols-2 lg:gap-10">
           {galleryProducts.map((product, index) => {
             const indexLabel = String(index + 1).padStart(2, '0');
-            const isHalcrusAgents = product.slug === 'halcrus-agents';
-            const isClipsAstra = product.slug === 'clipsastra';
 
             return (
               <StaggerItem key={product.slug}>
@@ -189,41 +187,14 @@ export default function ShippedSystems() {
                     aria-label={`Read ${product.name} case study`}
                   >
                     <SpotlightFrame>
-                      <div
-                        className={cn(
-                          'relative aspect-[16/10] w-full overflow-hidden rounded-xl ring-1 ring-zinc-950/[0.08] dark:ring-white/[0.08]',
-                          isHalcrusAgents
-                            ? 'bg-[#050914]'
-                            : isClipsAstra
-                              ? 'bg-zinc-200 dark:bg-zinc-900 dark:ring-white/15'
-                              : 'bg-zinc-200 dark:bg-zinc-900',
-                        )}
-                      >
+                      <div className="relative aspect-[16/9] w-full overflow-hidden rounded-xl bg-[#09090B] ring-1 ring-zinc-950/[0.08] dark:ring-white/[0.08]">
                         {product.image && (
                           <Image
                             src={product.image}
                             alt={`${product.name} showcase`}
                             fill
-                            sizes="(max-width: 768px) 100vw, 540px"
-                            className={cn(
-                              'transition-all duration-500 ease-out group-hover:scale-[1.02]',
-                              isHalcrusAgents
-                                ? 'object-contain object-center p-2.5 sm:p-3'
-                                : cn(
-                                    'object-cover saturate-[0.9] group-hover:saturate-100',
-                                    product.imagePosition === 'top'
-                                      ? 'object-top'
-                                      : 'object-center',
-                                  ),
-                              isClipsAstra &&
-                                'dark:brightness-[0.88] dark:contrast-[1.04] dark:group-hover:brightness-[0.96]',
-                            )}
-                          />
-                        )}
-                        {isClipsAstra && (
-                          <span
-                            aria-hidden="true"
-                            className="pointer-events-none absolute inset-0 rounded-xl dark:shadow-[inset_0_0_24px_rgba(0,0,0,0.28)]"
+                            sizes="(max-width: 768px) 100vw, 560px"
+                            className="object-cover object-center saturate-[0.94] transition-all duration-500 ease-out group-hover:scale-[1.02] group-hover:saturate-100 motion-reduce:transition-none motion-reduce:group-hover:scale-100"
                           />
                         )}
                       </div>

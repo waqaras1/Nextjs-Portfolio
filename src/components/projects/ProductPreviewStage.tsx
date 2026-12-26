@@ -15,21 +15,16 @@ export default function ProductPreviewStage({
   size = 'default',
   className,
 }: ProductPreviewStageProps) {
-  const aspectClass = size === 'large' ? 'aspect-[16/9]' : 'aspect-[16/10]';
+  const aspectClass = 'aspect-[16/9]';
 
   if (product.image) {
-    const isHalcrusAgents = product.slug === 'halcrus-agents';
-    const isClipsAstra = product.slug === 'clipsastra';
     const objectPositionClass =
       product.imagePosition === 'top' ? 'object-top' : 'object-center';
 
     return (
       <div
         className={cn(
-          'relative w-full overflow-hidden rounded-xl border border-black/10 dark:border-white/10',
-          isHalcrusAgents
-            ? 'bg-[#050914]'
-            : 'bg-zinc-100 dark:bg-zinc-900',
+          'relative w-full overflow-hidden rounded-xl border border-zinc-950/[0.08] bg-[#09090B] dark:border-white/[0.1]',
           aspectClass,
           className,
         )}
@@ -40,18 +35,14 @@ export default function ProductPreviewStage({
           fill
           sizes={
             size === 'large'
-              ? '(max-width: 1024px) 100vw, 860px'
+              ? '(max-width: 1024px) 100vw, 960px'
               : size === 'compact'
-                ? '(max-width: 768px) 100vw, 320px'
-                : '(max-width: 768px) 100vw, 440px'
+                ? '(max-width: 768px) 100vw, 360px'
+                : '(max-width: 768px) 100vw, 520px'
           }
           className={cn(
-            'transition-all duration-500 ease-out group-hover:scale-[1.015]',
-            isHalcrusAgents
-              ? 'object-contain object-center p-2.5 sm:p-4'
-              : cn('object-cover', objectPositionClass),
-            isClipsAstra &&
-              'dark:brightness-[0.88] dark:contrast-[1.04] dark:group-hover:brightness-[0.96]',
+            'object-cover transition-all duration-500 ease-out group-hover:scale-[1.015] motion-reduce:transition-none motion-reduce:group-hover:scale-100',
+            objectPositionClass,
           )}
         />
       </div>
