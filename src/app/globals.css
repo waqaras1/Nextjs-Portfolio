@@ -1,0 +1,449 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@plugin "@tailwindcss/typography";
+
+@font-face {
+  font-family: 'Hanken Grotesk';
+  src: url('/fonts/HankenGrotesk-Variable.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Hanken Grotesk Italic';
+  src: url('/fonts/HankenGrotesk-Italic-Variable.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Geist Mono';
+  src: url('/fonts/GeistMono-Variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans:
+    'Hanken Grotesk', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    sans-serif;
+  --font-serif: var(--font-instrument-serif), Georgia, 'Times New Roman', serif;
+  --font-mono:
+    'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    monospace;
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --animate-marquee: marquee var(--duration, 40s) infinite linear;
+  --animate-marquee-vertical: marquee-vertical var(--duration, 40s) linear
+    infinite;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(calc(-100% - var(--gap)));
+  }
+}
+
+@keyframes marquee-vertical {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(calc(-100% - var(--gap)));
+  }
+}
+
+@keyframes shipped-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes hero-beam-shimmer {
+  0% {
+    stroke-dashoffset: 1800;
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.9;
+  }
+  75% {
+    opacity: 0.7;
+  }
+  100% {
+    stroke-dashoffset: -420;
+    opacity: 0;
+  }
+}
+
+@property --btn-beam-angle {
+  syntax: '<angle>';
+  initial-value: 0deg;
+  inherits: false;
+}
+
+@keyframes btn-beam-orbit {
+  from {
+    --btn-beam-angle: 0deg;
+  }
+  to {
+    --btn-beam-angle: 360deg;
+  }
+}
+
+@keyframes contrast-crack-left {
+  0% {
+    transform: translateX(0) skewX(-28deg);
+    opacity: 0;
+  }
+  18% {
+    opacity: 0.92;
+  }
+  100% {
+    transform: translateX(-260%) skewX(-28deg);
+    opacity: 0;
+  }
+}
+
+@keyframes contrast-crack-right {
+  0% {
+    transform: translateX(0) skewX(-28deg);
+    opacity: 0;
+  }
+  18% {
+    opacity: 0.92;
+  }
+  100% {
+    transform: translateX(260%) skewX(-28deg);
+    opacity: 0;
+  }
+}
+
+.group:hover .crack-blade-left {
+  animation: contrast-crack-left 500ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.group:hover .crack-blade-right {
+  animation: contrast-crack-right 500ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.btn-energy-ring {
+  background: conic-gradient(
+    from var(--btn-beam-angle),
+    transparent 0deg,
+    transparent 210deg,
+    rgba(255, 255, 255, 0.95) 285deg,
+    rgba(212, 212, 216, 0.45) 330deg,
+    transparent 360deg
+  );
+  animation: btn-beam-orbit 2.2s linear infinite;
+}
+
+@supports not (background: paint(something)) {
+  .btn-energy-ring-fallback {
+    animation: spin 2.2s linear infinite;
+  }
+}
+
+.animate-shipped-marquee {
+  animation: shipped-marquee 30s linear infinite;
+}
+
+.shipped-marquee-mask {
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 12%,
+    black 88%,
+    transparent
+  );
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 12%,
+    black 88%,
+    transparent
+  );
+}
+
+.hero-beam-shimmer {
+  stroke-dasharray: 240 1600;
+  stroke-dashoffset: 1800;
+  animation: hero-beam-shimmer 7.5s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-shipped-marquee,
+  .hero-beam-shimmer,
+  .btn-energy-ring,
+  .btn-energy-ring-fallback,
+  .group:hover .crack-blade-left,
+  .group:hover .crack-blade-right {
+    animation: none !important;
+  }
+  .hero-beam-shimmer {
+    opacity: 0;
+  }
+}
+
+/* Light Mode — Swiss Print & Ceramic Gallery */
+:root {
+  --radius: 0.75rem;
+  --blog-font-size: 16px;
+  --content-max-width: 72rem;
+  --section-padding-x: 1.5rem;
+
+  --background: #f3f3f5;
+  --foreground: #09090b;
+  --card: #ffffff;
+  --card-foreground: #09090b;
+  --popover: #ffffff;
+  --popover-foreground: #09090b;
+  --primary: #09090b;
+  --primary-foreground: #ffffff;
+  --secondary: #eaeaee;
+  --secondary-foreground: #09090b;
+  --muted: #eaeaee;
+  --muted-foreground: #52525b;
+  --accent: #eaeaee;
+  --accent-foreground: #09090b;
+  --destructive: #dc2626;
+  --border: rgba(9, 9, 11, 0.09);
+  --input: rgba(9, 9, 11, 0.14);
+  --ring: #09090b;
+
+  --chart-1: #18181b;
+  --chart-2: #52525b;
+  --chart-3: #71717a;
+  --chart-4: #a1a1aa;
+  --chart-5: #d4d4d8;
+
+  --sidebar: #ffffff;
+  --sidebar-foreground: #09090b;
+  --sidebar-primary: #09090b;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #eaeaee;
+  --sidebar-accent-foreground: #09090b;
+  --sidebar-border: rgba(9, 9, 11, 0.09);
+  --sidebar-ring: #09090b;
+
+  --dot-color: rgba(9, 9, 11, 0.07);
+  --dot-size: 1px;
+  --dot-space: 20px;
+  --dashed-border: rgba(9, 9, 11, 0.09);
+}
+
+/* Dark Mode — Deep Obsidian Monochrome */
+.dark {
+  --background: #09090b;
+  --foreground: #fafafa;
+  --card: #111113;
+  --card-foreground: #fafafa;
+  --popover: #111113;
+  --popover-foreground: #fafafa;
+  --primary: #fafafa;
+  --primary-foreground: #09090b;
+  --secondary: #18181b;
+  --secondary-foreground: #fafafa;
+  --muted: #18181b;
+  --muted-foreground: #a1a1aa;
+  --accent: #18181b;
+  --accent-foreground: #fafafa;
+  --destructive: #ef4444;
+  --border: rgba(255, 255, 255, 0.09);
+  --input: rgba(255, 255, 255, 0.14);
+  --ring: #fafafa;
+
+  --chart-1: #fafafa;
+  --chart-2: #a1a1aa;
+  --chart-3: #71717a;
+  --chart-4: #52525b;
+  --chart-5: #3f3f46;
+
+  --sidebar: #111113;
+  --sidebar-foreground: #fafafa;
+  --sidebar-primary: #fafafa;
+  --sidebar-primary-foreground: #09090b;
+  --sidebar-accent: #18181b;
+  --sidebar-accent-foreground: #fafafa;
+  --sidebar-border: rgba(255, 255, 255, 0.09);
+  --sidebar-ring: #fafafa;
+
+  --dot-color: rgba(255, 255, 255, 0.06);
+  --dashed-border: rgba(255, 255, 255, 0.09);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground overflow-x-hidden;
+  }
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+html,
+body {
+  overflow-x: clip;
+}
+
+/* Editorial content column */
+.content-column {
+  max-width: var(--content-max-width);
+  width: 100%;
+}
+
+.content-column-dashed {
+  position: relative;
+}
+
+/* Clean solid hairline rules */
+.border-dashed-rule,
+.border-dashed-horizontal {
+  display: block;
+  height: 1px;
+  border: none;
+  background-color: var(--border);
+}
+
+.border-dashed-section {
+  border-style: solid;
+  border-color: var(--border);
+}
+
+/* High-contrast monochrome primary CTA */
+.btn-primary,
+.btn-cobalt {
+  background-color: #09090b;
+  color: #fafafa;
+  border: 1px solid #09090b;
+  transition:
+    background-color 160ms ease,
+    border-color 160ms ease,
+    transform 160ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn-primary:hover,
+.btn-cobalt:hover {
+  background-color: #27272a;
+  border-color: #27272a;
+}
+
+.btn-primary:active,
+.btn-cobalt:active {
+  transform: translateY(0.5px);
+}
+
+.dark .btn-primary,
+.dark .btn-cobalt {
+  background-color: #fafafa;
+  color: #09090b;
+  border-color: #fafafa;
+}
+
+.dark .btn-primary:hover,
+.dark .btn-cobalt:hover {
+  background-color: #e4e4e7;
+  border-color: #e4e4e7;
+}
+
+.section-heading {
+  @apply text-2xl font-medium tracking-tight text-foreground;
+}
+
+.view-all-btn {
+  @apply inline-flex items-center justify-center gap-1.5 rounded-full border border-border bg-transparent px-4 py-2 text-xs font-medium text-foreground transition-colors hover:bg-muted;
+}
+
+.card-flat-interactive,
+.card-flat {
+  @apply rounded-xl border border-border bg-card transition-colors duration-200;
+}
+
+.text-secondary {
+  @apply text-zinc-600 dark:text-zinc-400;
+}
+
+.font-hanken-grotesk {
+  font-family: 'Hanken Grotesk', system-ui, sans-serif;
+}
+
+.font-geist-mono {
+  font-family: 'Geist Mono', ui-monospace, monospace;
+}
+
+/* Prose scaling */
+.prose pre {
+  @apply relative;
+}
+
+.prose .group:hover .opacity-0 {
+  @apply opacity-100;
+}
+
+.prose {
+  font-size: var(--blog-font-size);
+}
+
+.prose p,
+.prose li,
+.prose blockquote {
+  font-size: var(--blog-font-size);
+}

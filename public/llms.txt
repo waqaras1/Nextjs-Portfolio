@@ -1,0 +1,52 @@
+# Waqar Ahmed
+
+> Founding Product Engineer & AI Systems Architect — engineering 0-to-1 SaaS products from blank repository and VPS infrastructure through Meta, Shopify, and Google production approvals.
+
+## Availability & Relocation
+- Global Remote (US / EU / UK Timezones)
+- Open to Remote Founding / Senior Product Engineer roles, visa-sponsored onsite relocation (USA, Canada, UK), and select high-ticket 0-to-1 SaaS builds
+
+## Education
+- **B.S. Computer Science (BSCS)** — SZABIST (Shaheed Zulfikar Ali Bhutto Institute of Science and Technology), 2022–2026
+
+## Career History
+1. **Outsource Origin LLC** — Lead Product Engineer (`Sep 2026 – Present`, Remote): Engineered Halcrus Ads, CreatorCut, Halcrus Agents, and AdsLive ($50K+ combined MRR) and cleared Meta and Shopify production approvals.
+2. **ONEUPAI SOLUTIONS, INC.** — Founding Software Engineer (`Oct 2025 – Jul 2026`, Orlando, FL · Remote): First engineer. Built and shipped Wonkerbots.ai ($2K+ MRR, 100+ users) from blank repo to production.
+3. **AYKAYS Digital Agency** — Full Stack Developer (`Jul 2025 – Sep 2025`, Karachi · Hybrid): Shipped production Next.js, TypeScript, and PostgreSQL web apps ahead of schedule.
+4. **Fiverr** — Freelance Full Stack Engineer, Level 2 (`Jan 2023 – Jun 2025`, Remote): Delivered 300+ client orders with a 5-star rating and 100% completion rate.
+
+## Verified Track Record
+- **$52K+ Combined Client SaaS MRR** across end-to-end 0-to-1 products live in production
+- **5,600+ Active Paying Users** on zero-trial paid SaaS customer bases
+- **3 Tier-1 Platform Approvals Cleared Solo**: Meta App Review (3 live apps), Shopify App Approval, Google restricted OAuth
+- **300+ 5-Star Client Reviews** on Fiverr (Level 2 Seller, 100% delivery record)
+
+## Tier-1 Platform Approvals & Compliance
+- **Meta App Review (3 Production Apps Approved — Halcrus Ads, Halcrus Agents, AdsLive):** Cleared up to 16 restricted production permissions end-to-end including `Marketing API Access Tier`, `ads_management`, `business_management`, `ads_read`, `instagram_content_publish`, and `pages_messaging` (screencasts, data-use compliance, and revision cycles handled solo).
+- **Shopify App Approval (Halcrus Agents):** Approved production OAuth and Storefront/Admin API integration for automated AI product-image regeneration, storefront audits, and SEO updates.
+- **Google OAuth Verification (BotraAI):** Cleared Google restricted production OAuth review for `calendar.events` real-time availability checks and native Google Meet booking without third-party scheduling middleware.
+
+## Client Products Engineered End-to-End ($52K+ Combined MRR)
+1. **Halcrus Ads** (`https://ads.halcrus.ai/login`, Outsource Origin LLC) — $20K+ MRR, 2,000+ users, Meta Approved. Autonomous Meta Ads specialist AI agent auditing live ad spend and preventing wasted budget.
+2. **CreatorCut** (`https://creatorcut.ai/fe-launch`, Outsource Origin LLC) — $15K+ MRR, 2,000+ users. AI video clipping & repurposing pipeline with viral scoring, styled captions, built-in browser editor, and 1-click social publishing.
+3. **Halcrus Agents** (`https://halcrus.ai/`, Outsource Origin LLC) — $10K+ MRR, 1,000+ users, Meta + Shopify Approved. Multi-agent marketing and Shopify AI workspace with image regeneration, storefront audits, SEO automation, and 6-platform publishing.
+4. **AdsLive** (`https://adslive.org`, Outsource Origin LLC) — $5K+ MRR, 500+ users, Meta Approved. Conversational AI employee ("ChatGPT for Meta Ads") for drafting, launching, and optimizing Meta campaigns.
+5. **Wonkerbots** (`https://wonkerbots.ai`, ONEUPAI SOLUTIONS, INC.) — $2K+ MRR, 100+ users. Production AI chatbot and multi-agent workflow automation platform.
+
+## Founder-Built SaaS Products
+1. **BotraAI** (`https://botraai.com`) — Google OAuth Verified. Website AI booking and support agent with OpenAI/Claude/Gemini routing, AES-256-GCM BYOK key vault, isolated client workspaces, two-way Gmail/Outlook handoff, and real-time host-site theme matching.
+2. **ClipsAstra** (`https://clipsastra.com`) — Live SaaS. AI long-form-to-short-form video repurposing SaaS built with Next.js, PostgreSQL, FFmpeg workers, and Cloudflare R2.
+
+## Core Capabilities
+- **0-to-1 SaaS & AI Systems:** Multi-LLM orchestration (OpenAI, Claude, Gemini), RAG pipelines, AES-256-GCM BYOK vaults, multi-tenant workspaces, Stripe billing
+- **Platform Approvals & Compliance:** Meta Marketing/Graph API, Shopify Storefront & Admin API, Google restricted OAuth
+- **Production Scale & VPS Ops:** Next.js, TypeScript, Node.js, PostgreSQL/Neon, Redis, Docker, FFmpeg, Cloudflare R2, Linux VPS hardening & CI/CD
+
+## Contact & Booking
+- About & Story: https://waqaras.vercel.app/about
+- Email: waqaras.dev@gmail.com
+- Book a 15-Min Scoping Call: https://cal.com/waqaras1/quick-call
+- GitHub: https://github.com/waqaras1
+- LinkedIn: https://www.linkedin.com/in/waqaras
+- X: https://x.com/waqar_ships
+- Resume PDF: https://waqaras.vercel.app/resume/Waqar_Ahmed_resume.pdf

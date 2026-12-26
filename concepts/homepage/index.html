@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Waqar homepage concept</title>
+<meta name="claude:search" content="A homepage concept for a software engineer's portfolio. It shows a headline, live product screenshots, a platform review explorer, ways to work together and contact links, on bright yellow and white. Blue dashed notes mark missing proof, and a button hides them. Also called a portfolio redesign, landing page mock-up or personal website draft.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+<style>
+:root{color-scheme:light;--y:#ffd60a;--ink:#141414;--mut:#55554f;--stone:#eeeeea;--line:#cfcfc8;--note:#1746d1}
+*,::before,::after{box-sizing:border-box}*{min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:4px}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0}
+ul{padding:0;list-style:none}
+h1,h2{font-stretch:112%;font-weight:750;line-height:1.04;letter-spacing:-.025em;text-wrap:balance}
+h1{font-size:clamp(36px,4.6vw,66px)}
+h2{font-size:clamp(30px,3.5vw,48px)}
+h3{font-size:24px;line-height:1.2;font-weight:700;letter-spacing:-.01em}
+.band{padding:clamp(56px,7vw,104px) max(5vw,16px)}
+.in{max-width:1240px;margin:auto}
+.lead{font-size:clamp(18px,1.5vw,21px);line-height:1.5;max-width:36em}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:10px 24px;border-radius:4px;background:var(--ink);color:#fff;font-weight:650;text-decoration:none}
+.btn:hover{background:#3a3a36}
+:focus-visible{outline:3px solid var(--note);outline-offset:3px}
+
+/* concept notes: never part of the final site */
+.gap{border:1.5px dashed var(--note);border-radius:4px;background:#eef2ff;color:#12348f;padding:10px 14px;font-size:15px;line-height:1.45}
+.gap b{font-weight:700}
+.clean .gap{display:none}
+.bar{background:#eef2ff;color:#12348f;padding:8px max(5vw,16px);font-size:15px}
+.bar .in{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.bar button{flex:none;min-height:44px;padding:6px 16px;font:inherit;font-weight:650;color:#fff;background:var(--note);border:0;border-radius:4px;cursor:pointer}
+
+/* hero */
+.hero{background:var(--y);padding:0 max(5vw,16px);overflow:hidden}
+nav{display:flex;align-items:center;gap:8px 28px;padding:20px 0;font-weight:600}
+nav a{text-decoration:none;padding:10px 0}
+nav a:hover{text-decoration:underline}
+nav .name{font-size:20px;font-weight:750;font-stretch:112%;margin-right:auto}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center;padding:clamp(28px,4vw,60px) 0 clamp(48px,6vw,88px)}
+.hero .lead{margin:24px 0 32px}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:12px 26px}
+.acts a:not(.btn){font-weight:650;padding:10px 0}
+.pile{position:relative;height:clamp(400px,39vw,570px);margin-right:-14vw}
+.pile img{position:absolute;width:88%;border-radius:8px;box-shadow:0 2px 0 #0003,0 22px 44px -14px #6b550099}
+.pile img:nth-child(1){top:0;left:22%}
+.pile img:nth-child(2){top:27%;left:11%}
+.pile img:nth-child(3){top:54%;left:0}
+
+/* figures */
+.figs{display:flex;flex-wrap:wrap;gap:28px 40px;padding:36px max(5vw,16px);border-bottom:1px solid var(--line)}
+.figs .in{display:flex;flex-wrap:wrap;gap:24px 40px;width:100%;align-items:stretch}
+.figs .in>div{flex:1 1 170px}
+.figs strong{display:block;font-size:clamp(34px,3.4vw,48px);font-stretch:112%;font-weight:750;line-height:1.1;letter-spacing:-.02em}
+.figs span{color:var(--mut)}.figs .gap span{color:inherit}
+
+/* work */
+.head{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px 64px;align-items:end;margin-bottom:clamp(36px,4vw,56px)}
+.case{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:clamp(24px,3.5vw,52px);align-items:start;padding:clamp(28px,3.5vw,48px) 0;border-top:1px solid var(--ink)}
+.case .shot{display:block;border-radius:6px;overflow:hidden;background:#0b1020}
+.case img{width:100%;transition:transform .5s}
+.case .shot:hover img{transform:scale(1.02)}
+.case p{margin:10px 0 0}
+.case .role{color:var(--mut)}
+.case ul{margin:18px 0;border-top:1px solid var(--line)}
+.case li{padding:10px 0;border-bottom:1px solid var(--line);font-size:16px}
+.case .visit{display:inline-block;font-weight:650;padding:8px 0;margin-bottom:8px}
+.slots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.slots .gap{padding:28px;min-height:220px}
+.slots h3{margin-bottom:10px}
+
+/* approvals */
+.appr{background:var(--stone)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.tabs button{min-height:52px;padding:10px 26px;font:inherit;font-size:19px;font-weight:700;color:var(--ink);background:transparent;border:1.5px solid var(--ink);border-radius:4px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--ink);color:#fff}
+.file{background:#fff;border-radius:6px;padding:clamp(22px,3.4vw,48px)}
+.track{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);margin:0 0 40px}
+.track li{position:relative;padding:34px 12px 0 0;font-weight:650;line-height:1.3}
+.track li::before{content:"";position:absolute;left:0;right:0;top:11px;height:4px;background:var(--ink);transform-origin:left;animation:run .45s both;animation-delay:calc(var(--i)*.3s)}
+.track li:last-child::before{display:none}
+.track li::after{content:"";position:absolute;left:0;top:2px;width:22px;height:22px;border-radius:50%;background:var(--ink);border:5px solid var(--ink)}
+.track .back::after{background:#fff}
+.track li:last-child{padding-top:0}
+.track li:last-child::after{display:none}
+.stamp{display:inline-block;background:var(--y);padding:7px 16px;border-radius:4px;font-size:20px;font-weight:750;animation:hit .3s both;animation-delay:calc(var(--i)*.3s)}
+@keyframes run{from{transform:scaleX(0)}}
+@keyframes hit{from{transform:scale(1.35);opacity:0}}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 56px}
+.cols li{padding:10px 0;border-bottom:1px solid var(--line)}
+.cols h3{font-size:20px;margin-bottom:8px}
+.file .gap{margin-top:28px}
+
+/* hire */
+.offers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 64px}
+.offers div{padding:28px 0;border-top:1px solid var(--ink)}
+.offers p{margin-top:10px;max-width:32em}
+.offers+.gap{margin-top:12px}
+
+/* reviews */
+.rev{background:var(--stone)}
+.rev .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:32px 64px;align-items:center}
+.rev h2{margin-bottom:18px}
+.quotes{display:grid;gap:14px}
+.quotes .gap{padding:22px}
+.clean .rev .in{grid-template-columns:minmax(0,1fr)}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:40px 72px}
+.me{width:168px;height:168px;border-radius:50%;margin-bottom:28px}
+.about .lead{margin-top:18px}
+.about .gap{margin-top:24px}
+.jobs div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 20px;padding:18px 0;border-top:1px solid var(--line)}
+.jobs div:first-child{border-color:var(--ink)}
+.jobs dt{font-weight:700}
+.jobs dd{color:var(--mut)}
+.jobs dd:last-child{grid-column:1/-1}
+
+/* close */
+footer{background:var(--y)}
+footer .lead{margin:20px 0 32px}
+footer .gap{display:inline-block;margin-top:28px}
+.foot{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:clamp(48px,6vw,88px);padding-top:20px;border-top:1px solid var(--ink)}
+.foot span{margin-right:auto}
+
+@media(max-width:860px){
+ .hero .top,.head,.case,.rev .in,.about{grid-template-columns:minmax(0,1fr)}
+ .hero .top{padding-bottom:0}
+ .pile{height:62vw;margin-right:-8vw}
+}
+@media(max-width:600px){
+ nav a:not(.name):not(.btn){display:none}
+ nav .btn{min-height:44px;padding:8px 18px}
+ .slots,.cols,.offers{grid-template-columns:minmax(0,1fr)}
+ .slots .gap{min-height:0}
+ .figs .in>div{flex-basis:130px}
+ .tabs button{padding:10px 16px;font-size:17px}
+ .track{grid-auto-flow:row;gap:0}
+ .track li{padding:0 0 26px 38px}
+ .track li::before{left:9px;right:auto;top:6px;bottom:-4px;width:4px;height:auto;transform-origin:top;animation-name:drop}
+ @keyframes drop{from{transform:scaleY(0)}}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="bar"><div class="in"><span id="count">Concept. Blue notes mark missing proof.</span><button id="toggle" aria-pressed="false">Hide notes</button></div></div>
+
+<header class="hero"><div class="in">
+ <nav aria-label="Main">
+  <a class="name" href="#top">Waqar Ahmed</a>
+  <a href="#work">Work</a><a href="#approvals">Approvals</a><a href="#hire">Hire me</a><a href="#about">About</a>
+  <a class="btn" href="https://cal.com/waqaras1/quick-call">Book a call</a>
+ </nav>
+ <div class="top" id="top">
+  <div>
+   <h1>I build AI products and get them live, approved and paid for.</h1>
+   <p class="lead">Founding engineer for hire. I take SaaS from an idea to paying customers, including the Meta, Shopify and Google reviews that can stall a launch.</p>
+   <div class="acts"><a class="btn" href="https://cal.com/waqaras1/quick-call">Book a 30-minute call</a><a href="#work">See the products</a></div>
+  </div>
+  <div class="pile">
+   <img src="img/oneupai.jpg" alt="OneUpAI homepage">
+   <img src="img/wonkerbots.jpg" alt="Wonkerbots homepage">
+   <img src="img/botraai.jpg" alt="BotraAI homepage">
+  </div>
+ </div>
+</div></header>
+
+<section class="figs" aria-label="Track record"><div class="in">
+ <div><strong>4</strong><span>products live today</span></div>
+ <div><strong>3</strong><span>platforms approved: Meta, Shopify, Google</span></div>
+ <div><strong>300+</strong><span>Fiverr projects, five-star rating</span></div>
+ <div class="gap"><strong>~$10K</strong><span>MRR. <b>Needed:</b> per product or combined, plus a dashboard screenshot.</span></div>
+ <div class="gap"><strong>1,000+</strong><span>paid users. <b>Needed:</b> per product or in total, plus a screenshot.</span></div>
+</div></section>
+
+<section class="band" id="work"><div class="in">
+ <div class="head"><h2>Products you can open right now</h2><p class="lead">Each one covers the whole job: product, interface, backend, billing and deployment.</p></div>
+ <div id="cases"></div>
+ <div class="slots">
+  <div class="gap"><h3>A chat assistant for Meta ads</h3><p>This could be your strongest case study: a ChatGPT-style tool for ads that passed Meta's review.</p><p><b>Needed:</b> name, URL, logo, screenshot, your role, and whether it can be shown publicly.</p></div>
+  <div class="gap"><h3>A prompt-driven Shopify app</h3><p>Merchants connect a store, then ask it to regenerate product images, audit the store or update SEO.</p><p><b>Needed:</b> name, App Store listing, logo, screenshot and your role.</p></div>
+ </div>
+</div></section>
+
+<section class="band appr" id="approvals"><div class="in">
+ <div class="head"><h2>I get apps through platform review</h2><p class="lead">A finished product still can't launch if the platform says no. I handle the submission, the reviewer's questions and the fixes.</p></div>
+ <div class="tabs" id="tabs"></div>
+ <div class="file" id="file" aria-live="polite"></div>
+</div></section>
+
+<section class="band" id="hire"><div class="in">
+ <div class="head"><h2>Four ways to work with me</h2><p class="lead">Freelance, contract or full time, and always remote.</p></div>
+ <div class="offers">
+  <div><h3>Build my product</h3><p>You have the idea. I design, build and launch the first version, with accounts, billing and hosting in place.</p></div>
+  <div><h3>Get my app approved</h3><p>Your Meta, Shopify or Google submission is stuck or not started. I prepare it, fix what reviewers flag and resubmit.</p></div>
+  <div><h3>Rescue my codebase</h3><p>Your app was built fast and now breaks. I find the cause, repair it and leave it in a state you can build on.</p></div>
+  <div><h3>Join as founding engineer</h3><p>You need someone to own the technical side from the first commit. I did that at OneUpAI, working directly with the founder.</p></div>
+ </div>
+ <p class="gap"><b>To decide:</b> do you want to show starting prices or typical timelines? They filter out poor-fit enquiries.</p>
+</div></section>
+
+<section class="band rev"><div class="in">
+ <div><h2>300+ projects on Fiverr, rated five stars</h2><p class="lead">Level 2 seller, working with clients worldwide from 2023 to 2025.</p><p class="gap" style="margin-top:22px"><b>Needed:</b> your Fiverr profile link, so visitors can check this themselves.</p></div>
+ <div class="quotes">
+  <p class="gap"><b>A product launch review.</b> Paste one word for word, with the client's username and country.</p>
+  <p class="gap"><b>A rescue or bug-fix review.</b> Best if it mentions speed or a specific result.</p>
+  <p class="gap"><b>A founder or manager quote.</b> OneUpAI or Aykays, with permission and a LinkedIn link. I left the current site's testimonials out until you confirm them.</p>
+ </div>
+</div></section>
+
+<section class="band" id="about"><div class="in about">
+ <div><img class="me" src="img/waqar.jpg" alt="Waqar Ahmed"><h2>One engineer, the whole product</h2><p class="lead">I'm Waqar, a software engineer in Karachi. I work mainly in TypeScript, React, Next.js, Node.js and PostgreSQL, and I build the AI parts too: retrieval, agents and model routing.</p><p class="gap"><b>Needed:</b> your usual working hours, so we can show overlap with US and European teams.</p></div>
+ <dl class="jobs">
+  <div><dt>OneUpAI Solutions</dt><dd>Oct 2025 – Jul 2026</dd><dd>Founding software engineer, remote for a company in Orlando</dd></div>
+  <div><dt>Aykays Digital Agency</dt><dd>Jul – Sep 2025</dd><dd>Full-stack developer on client web applications</dd></div>
+  <div><dt>Fiverr</dt><dd>Jan 2023 – Jun 2025</dd><dd>Freelance full-stack developer</dd></div>
+  <div><dt>SZABIST University</dt><dd>2022 – 2026</dd><dd>BS in Computer Science</dd></div>
+ </dl>
+</div></section>
+
+<footer class="band"><div class="in">
+ <h2>Tell me what you're trying to launch</h2>
+ <p class="lead">Thirty minutes, no preparation needed. You'll leave knowing what I'd build first and what could hold it up.</p>
+ <div class="acts"><a class="btn" href="https://cal.com/waqaras1/quick-call">Book a 30-minute call</a><a href="mailto:waqaras.dev@gmail.com">waqaras.dev@gmail.com</a></div>
+ <p class="gap"><b>Needed:</b> the right WhatsApp number. The site and resume list different ones.</p>
+ <div class="foot"><span>Waqar Ahmed</span><a href="https://github.com/waqaras1">GitHub</a><a href="https://www.linkedin.com/in/waqaras">LinkedIn</a></div>
+</div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const cases=[
+ {n:'BotraAI',u:'https://botraai.com',i:'botraai',r:'Solo founder',d:'An AI agent that learns a business’s website, answers its visitors and books meetings in the chat.',
+  l:['Crawling, document ingestion and vector search, so answers come from the customer’s own content','Google Calendar and Meet booking inside the conversation','Dashboard, embeddable widget, billing and multi-tenant backend'],
+  g:'paying customers or revenue, and one hard problem you solved.'},
+ {n:'Wonkerbots',u:'https://wonkerbots.ai',i:'wonkerbots',r:'Built and launched by me',d:'A marketplace of 15+ AI agents that turn a prompt into finished videos, images and 3D models.',
+  l:['A model chosen for each task, to balance quality against cost','Retries, caching and provider fallbacks when a model fails','Pay-as-you-go credits, with no subscription'],
+  g:'do you own it or was it for a client? Plus users or generations to date.'},
+ {n:'OneUpAI',u:'https://oneupai.com',i:'oneupai',r:'Founding software engineer',d:'AI video agents that turn a business’s ideas, photos and recordings into publishable content.',
+  l:['Scheduled, retry-safe publishing through the Meta Graph API','TypeScript monorepo with Prisma, Redis and BullMQ','Stripe billing and webhooks that stay correct under retries'],
+  g:'which parts of today’s video product you built. Your resume describes an earlier website builder.'},
+ {n:'SiteSignal',u:'https://sitesignal0.vercel.app',i:'sitesignal',r:'Designed and built by me',d:'Finds local businesses with outdated websites, shows what’s wrong and drafts the outreach message.',
+  l:['Website checks for speed, security and mobile support','A score for every prospect','Monthly plans for freelancers and agencies'],
+  g:'a custom domain. A vercel.app address looks unfinished beside the others.'}];
+$('cases').innerHTML=cases.map(c=>`<article class="case"><a class="shot" href="${c.u}" aria-label="Open ${c.n}"><img src="img/${c.i}.jpg" alt="${c.n} homepage"></a><div><h3>${c.n}</h3><p class="role">${c.r}</p><p>${c.d}</p><ul>${c.l.map(x=>`<li>${x}</li>`).join('')}</ul><a class="visit" href="${c.u}">Visit ${c.n}</a><p class="gap"><b>Needed:</b> ${c.g}</p></div></article>`).join('');
+
+const files={
+ Meta:{s:['Submitted','Changes requested','Revised and resubmitted'],a:'Access approved',x:['Business management','Ads','Pixels','Instagram basic'],
+  y:['A written reason for every permission','A screen recording of each one in use','A working test login for the reviewer'],g:'exact permission names, how many review rounds, dates, and a screenshot of the approval.'},
+ Shopify:{s:['Submitted','In review'],a:'App approved',x:['Regenerate and update product images','Audit the store','Update SEO'],
+  y:['An install flow that works first time','Privacy and data-deletion webhooks','A complete, accurate App Store listing'],g:'App Store link, dates, and any changes Shopify asked for.'},
+ Google:{s:['Submitted','In review'],a:'Access approved',x:['Google Calendar','Google Meet'],
+  y:['A verified domain and privacy policy','A reason for each scope requested','A video of the sign-in and the feature'],g:'the approval email, and confirmation that this was for BotraAI. Its site shows a “Google Verified” badge.'}};
+const show=k=>{const f=files[k];
+ for(const b of $('tabs').children)b.setAttribute('aria-pressed',b.textContent===k);
+ $('file').innerHTML=`<ul class="track">${f.s.map((t,i)=>`<li style="--i:${i}" class="${t[0]==='C'?'back':''}">${t}</li>`).join('')}<li style="--i:${f.s.length}"><span class="stamp">${f.a}</span></li></ul><div class="cols"><div><h3>${k==='Shopify'?'What the app does':'What the app needed'}</h3><ul>${f.x.map(t=>`<li>${t}</li>`).join('')}</ul></div><div><h3>What reviewers look for</h3><ul>${f.y.map(t=>`<li>${t}</li>`).join('')}</ul></div></div><p class="gap"><b>Needed:</b> ${f.g}</p>`};
+$('tabs').innerHTML=Object.keys(files).map(k=>`<button type="button">${k}</button>`).join('');
+$('tabs').onclick=e=>{const b=e.target.closest('button');if(b)show(b.textContent)};
+show('Meta');
+
+const n=document.querySelectorAll('.gap').length+Object.keys(files).length-1;
+$('count').textContent=`Concept. ${n} blue notes mark missing proof.`;
+$('toggle').onclick=e=>{const c=document.body.classList.toggle('clean');e.target.textContent=c?'Show notes':'Hide notes';e.target.setAttribute('aria-pressed',c)};
+}
+</script>
+</body>
+</html>
