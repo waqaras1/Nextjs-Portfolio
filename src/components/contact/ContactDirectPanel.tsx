@@ -93,8 +93,7 @@ export default function ContactDirectPanel() {
           </span>
           <a
             href={portfolioIdentity.resumeUrl}
-            target="_blank"
-            rel="noopener noreferrer"
+            download={portfolioIdentity.resumeFilename}
             className="underline-offset-4 transition-colors hover:text-[#09090B] hover:underline dark:hover:text-[#FAFAFA]"
           >
             Resume PDF

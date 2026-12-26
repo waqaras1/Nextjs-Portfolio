@@ -158,13 +158,12 @@ export default function Hero() {
                 ·
               </span>
               <CraftTooltip
-                title="Resume PDF"
-                description="Open or download Waqar Ahmed's CV directly"
+                title="Resume PDF (2026)"
+                description="Download Waqar Ahmed's latest 2-page CV directly"
               >
                 <a
                   href={portfolioIdentity.resumeUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  download={portfolioIdentity.resumeFilename}
                   className={quietLinkClass}
                 >
                   Resume

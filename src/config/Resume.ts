@@ -1,3 +1,6 @@
+import { portfolioIdentity } from '@/config/PortfolioData';
+
 export const resumeConfig = {
-  url: '/resume/Waqar_Ahmed_resume.pdf',
+  url: portfolioIdentity.resumeUrl,
+  filename: portfolioIdentity.resumeFilename,
 };

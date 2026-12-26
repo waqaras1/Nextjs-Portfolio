@@ -25,6 +25,7 @@ export interface PortfolioIdentity {
   email: string;
   calUrl: string;
   resumeUrl: string;
+  resumeFilename: string;
   heroSubheadline: string;
   socials: SocialLinkItem[];
 }
@@ -193,7 +194,8 @@ export const portfolioIdentity: PortfolioIdentity = {
   avatar: '/portrait.jpg',
   email: 'waqaras.dev@gmail.com',
   calUrl: 'https://cal.com/waqaras1/quick-call',
-  resumeUrl: '/resume/Waqar_Ahmed_resume.pdf',
+  resumeUrl: '/resume/Waqar_Ahmed_Resume_2026.pdf',
+  resumeFilename: 'Waqar_Ahmed_Resume_2026.pdf',
   heroSubheadline:
     'Full-stack architecture, VPS scale, and Meta, Shopify & Google production approvals, shipped for 5,600+ paying users.',
   socials: [

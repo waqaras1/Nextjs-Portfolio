@@ -127,7 +127,7 @@ export const heroConfig = {
     {
       variant: 'outline',
       text: 'Check my resume',
-      href: '/resume/Waqar_Ahmed_resume.pdf',
+      href: '/resume/Waqar_Ahmed_Resume_2026.pdf',
       icon: 'CV',
     },
   ],
